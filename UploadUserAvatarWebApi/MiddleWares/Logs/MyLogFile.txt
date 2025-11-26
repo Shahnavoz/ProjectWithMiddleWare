@@ -1,0 +1,9 @@
+Start Time: 20.11.2025 9:42:00 -- IP: ::1 -- Method: GET -- Path: /api/User?userId=1
+Duration Time: 1180,4764 -- Status: 200Start Time: 20.11.2025 14:02:21 -- IP: ::1 -- Method: GET -- Path: /api/User/GetAllUsers
+Duration Time: 903,0676 -- Status: 200Start Time: 20.11.2025 14:02:40 -- IP: ::1 -- Method: GET -- Path: /api/User?userId=1
+Duration Time: 79,4914 -- Status: 200Start Time: 20.11.2025 14:05:10 -- IP: ::1 -- Method: GET -- Path: /api/User?userId=1
+Duration Time: 1074,3383 -- Status: 200Start Time: 20.11.2025 14:05:21 -- IP: ::1 -- Method: GET -- Path: /api/User?userId=2
+Duration Time: 55,6281 -- Status: 200Start Time: 20.11.2025 14:09:14 -- IP: ::1 -- Method: POST -- Path: /api/User/CreateUser?FullName=NewFile&Phone=123654789
+Duration Time: 333,37 -- Status: 200Start Time: 20.11.2025 14:09:24 -- IP: ::1 -- Method: GET -- Path: /api/User/GetAllUsers
+Duration Time: 29,8788 -- Status: 200Start Time: 20.11.2025 14:10:27 -- IP: ::1 -- Method: PUT -- Path: /api/User
+Duration Time: 118,6677 -- Status: 200
